@@ -1,0 +1,202 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Valentine's Day ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Floating hearts background animation -->
+    <div class="hearts-container" id="heartsContainer"></div>
+
+
+
+    <audio id="bgMusic" loop>
+        <source src="assets/music/tum-he-ho.webm" type="audio/webm">
+    </audio>
+
+    <!-- Lock Screen -->
+    <div class="lock-screen" id="lockScreen">
+        <div class="lock-content">
+            <div class="lock-heart">🔒💖</div>
+            <h2 class="lock-title">Before We Begin...</h2>
+            <p class="lock-question">What do I lovingly call you?</p>
+            <input type="text" id="lockAnswer" class="lock-input" placeholder="Your answer..." autocomplete="off">
+            <button onclick="checkLockAnswer()" class="primary-btn glow-btn lock-btn">Unlock 💕</button>
+            <p class="lock-hint" id="lockHint" style="display: none;"></p>
+        </div>
+    </div>
+
+    <!-- Main Container -->
+    <div class="app-container" id="mainApp" style="display: none;">
+
+        <!-- Section 1: Welcome Screen -->
+        <section class="section active" id="welcomeSection">
+            <div class="content-wrapper fade-in">
+                <div class="heart-icon-large">💖</div>
+                <h1 class="romantic-title">To My Dearest Anusha</h1>
+                <p class="romantic-subtitle">My Madam, my Anu, every moment with you feels like a beautiful dream</p>
+                <button class="primary-btn glow-btn" onclick="nextSection('photosSection')">
+                    Begin Our Journey ✨
+                </button>
+            </div>
+        </section>
+
+        <!-- Section 2: Photo Memories -->
+        <section class="section" id="photosSection">
+            <div class="content-wrapper fade-in">
+                <h2 class="section-title">Our Beautiful Memories Together 📸</h2>
+                <div class="photo-slider">
+                    <button class="slider-btn prev-btn" onclick="previousPhoto()">❮</button>
+                    <!-- Photos will be loaded dynamically via JS -->
+                    <button class="slider-btn next-btn" onclick="nextPhoto()">❯</button>
+                </div>
+                <div class="slider-dots" id="sliderDots"></div>
+                <button class="primary-btn glow-btn" onclick="nextSection('messageSection')">
+                    Continue 💕
+                </button>
+            </div>
+        </section>
+
+        <!-- Section 2.5: Mood Choice -->
+        <section class="section" id="moodSection">
+            <div class="content-wrapper fade-in">
+                <h2 class="section-title">How Are You Feeling Today, Madam? 💭</h2>
+                <p class="mood-subtitle">Choose what your heart feels...</p>
+                <div class="mood-choices">
+                    <div class="mood-card" onclick="selectMood('happy')" data-mood="happy">
+                        <div class="mood-emoji">😊</div>
+                        <p class="mood-label">Happy</p>
+                    </div>
+                    <div class="mood-card" onclick="selectMood('missing')" data-mood="missing">
+                        <div class="mood-emoji">💔</div>
+                        <p class="mood-label">Missing You</p>
+                    </div>
+                    <div class="mood-card" onclick="selectMood('curious')" data-mood="curious">
+                        <div class="mood-emoji">😏</div>
+                        <p class="mood-label">Curious</p>
+                    </div>
+                </div>
+                <div class="mood-response" id="moodResponse" style="display: none;">
+                    <div class="mood-message-card">
+                        <p class="mood-message" id="moodMessage"></p>
+                        <button class="primary-btn glow-btn" onclick="nextSection('timelineSection')"
+                            style="margin-top: 20px;">
+                            Continue Our Story 💕
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2.7: Love Timeline -->
+        <section class="section" id="timelineSection">
+            <div class="content-wrapper fade-in">
+                <h2 class="section-title">Our Journey Together 💫</h2>
+                <p class="timeline-subtitle">Every moment brought us closer...</p>
+                <div class="timeline">
+                    <div class="timeline-item" data-index="0">
+                        <div class="timeline-icon">💬</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">First Chat</h3>
+                            <p class="timeline-text">When words became the beginning of forever</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-index="1">
+                        <div class="timeline-icon">✨</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">First Meet</h3>
+                            <p class="timeline-text">The day my heart recognized its home</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-index="2">
+                        <div class="timeline-icon">💔</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">Challenges We Faced</h3>
+                            <p class="timeline-text">Every storm made our bond stronger</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" data-index="3">
+                        <div class="timeline-icon">💪</div>
+                        <div class="timeline-content">
+                            <h3 class="timeline-title">Stronger Together</h3>
+                            <p class="timeline-text">Growing, loving, and building our forever</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="primary-btn glow-btn" id="timelineNextBtn"
+                    style="opacity: 0; pointer-events: none; margin-top: 30px;" onclick="nextSection('messageSection')">
+                    Read My Message 💌
+                </button>
+            </div>
+        </section>
+
+        <!-- Section 3: Love Message (Typewriter Effect) -->
+        <section class="section" id="messageSection">
+            <div class="content-wrapper fade-in">
+                <h2 class="section-title">A Message For My Madam ❤️</h2>
+                <div class="message-card">
+                    <p class="typewriter-text" id="typewriterText"></p>
+                    <div class="cursor" id="cursor"></div>
+                </div>
+                <button class="primary-btn glow-btn" id="messageNextBtn" style="opacity: 0; pointer-events: none;"
+                    onclick="nextSection('onelastSection')">
+                    Next 🌹
+                </button>
+            </div>
+        </section>
+
+        <!-- Section 4: One Last Thing (Enhanced Surprise) -->
+        <section class="section" id="onelastSection">
+            <div class="content-wrapper fade-in">
+                <h2 class="section-title">One Last Thing, Madam... 💫</h2>
+                <p class="onelast-hint">There's something I need to tell you</p>
+                <button class="primary-btn glow-btn onelast-reveal-btn" id="onelastRevealBtn" onclick="revealOneLast()">
+                    Click Here 💝
+                </button>
+                <div class="onelast-overlay" id="onelastOverlay" style="display: none;"></div>
+                <div class="onelast-surprise" id="onelastSurprise" style="display: none;">
+                    <div class="onelast-content">
+                        <div class="onelast-hearts" id="onelastHearts"></div>
+                        <p class="onelast-message" id="onelastMessage"></p>
+                        <div class="onelast-final-question" id="onelastFinalQuestion" style="display: none;">
+                            <h3 class="final-question-text">Anusha, Will you be my Valentine? ❤️</h3>
+
+                            <button class="primary-btn glow-btn yes-btn" onclick="acceptValentine()">YES! </button>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Final Valentine Proposal -->
+        <section class="section" id="proposalSection">
+            <div class="content-wrapper fade-in">
+                <h2 class="section-title proposal-title">The Most Important Question ✨</h2>
+                <div class="proposal-card">
+                    <div class="big-heart">💗</div>
+                    <h3 class="proposal-question">Anu, Will you be my Valentine?</h3>
+                    <p class="proposal-text">You mean the world to me, Madam. I can't imagine life without you.</p>
+                    <button class="primary-btn glow-btn proposal-btn" id="proposalBtn" onclick="acceptProposal()">
+                        Yes, Forever! 💖
+                    </button>
+                </div>
+                <div class="confetti-container" id="confettiContainer"></div>
+                <div class="final-message" id="finalMessage" style="display: none;">
+                    <h2 class="celebration-text">You've Made Me The Happiest! 🎉</h2>
+                    <p class="celebration-subtext">Happy Valentine's Day, Anusha! ❤️</p>
+                    <div class="heart-burst" id="heartBurst"></div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

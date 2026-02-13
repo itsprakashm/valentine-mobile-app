@@ -1,0 +1,24 @@
+# Instructions for Adding Assets
+
+## Photos
+
+Place 4 romantic photos in the `assets/photos/` folder with these exact names:
+- `photo1.jpg`
+- `photo2.jpg`
+- `photo3.jpg`
+- `photo4.jpg`
+
+**Note**: The app has graceful fallback - if images are missing, it will show beautiful gradient placeholders with the text "Memory 1 💕", "Memory 2 💕", etc.
+
+## Music
+
+Add a romantic MP3 audio file to `assets/music/` with the exact name:
+- `romantic.mp3`
+
+**Note**: If the music file is missing, the music control button will automatically hide and the app will work perfectly without music.
+
+## Quick Start
+
+You can test the app immediately even without photos or music - all features will work with elegant fallbacks!
+
+Simply open `index.html` in your browser.

@@ -1,0 +1,286 @@
+﻿gradlew.bat : 
+At line:1 char:110
++ ...  $env:Path; & 
+.\platforms\android\gradlew.bat 
+assembleDebug --stacktr ...
++                 ~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~
+    + CategoryInfo          : NotS 
+   pecified: (:String) [], Remote  
+  Exception
+    + FullyQualifiedErrorId : Nati 
+   veCommandError
+ 
+FAILURE: Build failed with an 
+exception.
+
+* What went wrong:
+Directory 'D:\anusha-app' does not 
+contain a Gradle build.
+
+A Gradle build's root directory 
+should contain one of the possible 
+settings files: settings.gradle, 
+settings.gradle.kts, 
+settings.gradle.dcl.It may also 
+contain one of the possible build 
+files: build.gradle, 
+build.gradle.kts, build.gradle.dcl.
+
+To create a new Gradle build in 
+this directory run 'gradlew init'
+
+For more information about the 
+'init' task, please refer to https:
+//docs.gradle.org/8.13/userguide/bu
+ild_init_plugin.html in the Gradle 
+documentation.
+
+For more details on creating a 
+Gradle build, please refer to https
+://docs.gradle.org/8.13/userguide/t
+utorial_using_tasks.html in the 
+Gradle documentation.
+
+* Try:
+> Run gradlew init to create a new 
+Gradle build in this directory.
+> Run with --info or --debug 
+option to get more log output.
+> Get more help at 
+https://help.gradle.org.
+
+* Exception is:
+org.gradle.internal.build.BuildLayo
+utValidator$BuildLayoutException: 
+Directory 'D:\anusha-app' does not 
+contain a Gradle build.
+
+A Gradle build's root directory 
+should contain one of the possible 
+settings files: settings.gradle, 
+settings.gradle.kts, 
+settings.gradle.dcl.It may also 
+contain one of the possible build 
+files: build.gradle, 
+build.gradle.kts, build.gradle.dcl.
+
+To create a new Gradle build in 
+this directory run 'gradlew init'
+
+For more information about the 
+'init' task, please refer to https:
+//docs.gradle.org/8.13/userguide/bu
+ild_init_plugin.html in the Gradle 
+documentation.
+
+For more details on creating a 
+Gradle build, please refer to https
+://docs.gradle.org/8.13/userguide/t
+utorial_using_tasks.html in the 
+Gradle documentation.
+	at org.gradle.internal.build.Build
+LayoutValidator.validate(BuildLayou
+tValidator.java:82)
+	at org.gradle.launcher.exec.BuildT
+reeLifecycleBuildActionExecutor.exe
+cute(BuildTreeLifecycleBuildActionE
+xecutor.java:64)
+	at org.gradle.launcher.exec.RunAsB
+uildOperationBuildActionExecutor$2.
+call(RunAsBuildOperationBuildAction
+Executor.java:67)
+	at org.gradle.launcher.exec.RunAsB
+uildOperationBuildActionExecutor$2.
+call(RunAsBuildOperationBuildAction
+Executor.java:63)
+	at org.gradle.internal.operations.
+DefaultBuildOperationRunner$Callabl
+eBuildOperationWorker.execute(Defau
+ltBuildOperationRunner.java:210)
+	at org.gradle.internal.operations.
+DefaultBuildOperationRunner$Callabl
+eBuildOperationWorker.execute(Defau
+ltBuildOperationRunner.java:205)
+	at org.gradle.internal.operations.
+DefaultBuildOperationRunner$2.execu
+te(DefaultBuildOperationRunner.java
+:67)
+	at org.gradle.internal.operations.
+DefaultBuildOperationRunner$2.execu
+te(DefaultBuildOperationRunner.java
+:60)
+	at org.gradle.internal.operations.
+DefaultBuildOperationRunner.execute
+(DefaultBuildOperationRunner.java:1
+67)
+	at org.gradle.internal.operations.
+DefaultBuildOperationRunner.execute
+(DefaultBuildOperationRunner.java:6
+0)
+	at org.gradle.internal.operations.
+DefaultBuildOperationRunner.call(De
+faultBuildOperationRunner.java:54)
+	at org.gradle.launcher.exec.RunAsB
+uildOperationBuildActionExecutor.ex
+ecute(RunAsBuildOperationBuildActio
+nExecutor.java:63)
+	at org.gradle.launcher.exec.RunAsW
+orkerThreadBuildActionExecutor.lamb
+da$execute$0(RunAsWorkerThreadBuild
+ActionExecutor.java:36)
+	at org.gradle.internal.work.Defaul
+tWorkerLeaseService.withLocks(Defau
+ltWorkerLeaseService.java:263)
+	at org.gradle.internal.work.Defaul
+tWorkerLeaseService.runAsWorkerThre
+ad(DefaultWorkerLeaseService.java:1
+27)
+	at org.gradle.launcher.exec.RunAsW
+orkerThreadBuildActionExecutor.exec
+ute(RunAsWorkerThreadBuildActionExe
+cutor.java:36)
+	at org.gradle.tooling.internal.pro
+vider.continuous.ContinuousBuildAct
+ionExecutor.execute(ContinuousBuild
+ActionExecutor.java:110)
+	at org.gradle.tooling.internal.pro
+vider.SubscribableBuildActionExecut
+or.execute(SubscribableBuildActionE
+xecutor.java:64)
+	at org.gradle.internal.session.Def
+aultBuildSessionContext.execute(Def
+aultBuildSessionContext.java:46)
+	at org.gradle.internal.buildproces
+s.execution.BuildSessionLifecycleBu
+ildActionExecutor$ActionImpl.apply(
+BuildSessionLifecycleBuildActionExe
+cutor.java:92)
+	at org.gradle.internal.buildproces
+s.execution.BuildSessionLifecycleBu
+ildActionExecutor$ActionImpl.apply(
+BuildSessionLifecycleBuildActionExe
+cutor.java:80)
+	at org.gradle.internal.session.Bui
+ldSessionState.run(BuildSessionStat
+e.java:73)
+	at org.gradle.internal.buildproces
+s.execution.BuildSessionLifecycleBu
+ildActionExecutor.execute(BuildSess
+ionLifecycleBuildActionExecutor.jav
+a:62)
+	at org.gradle.internal.buildproces
+s.execution.BuildSessionLifecycleBu
+ildActionExecutor.execute(BuildSess
+ionLifecycleBuildActionExecutor.jav
+a:41)
+	at org.gradle.internal.buildproces
+s.execution.StartParamsValidatingAc
+tionExecutor.execute(StartParamsVal
+idatingActionExecutor.java:64)
+	at org.gradle.internal.buildproces
+s.execution.StartParamsValidatingAc
+tionExecutor.execute(StartParamsVal
+idatingActionExecutor.java:32)
+	at org.gradle.internal.buildproces
+s.execution.SessionFailureReporting
+ActionExecutor.execute(SessionFailu
+reReportingActionExecutor.java:51)
+	at org.gradle.internal.buildproces
+s.execution.SessionFailureReporting
+ActionExecutor.execute(SessionFailu
+reReportingActionExecutor.java:39)
+	at org.gradle.internal.buildproces
+s.execution.SetupLoggingActionExecu
+tor.execute(SetupLoggingActionExecu
+tor.java:47)
+	at org.gradle.internal.buildproces
+s.execution.SetupLoggingActionExecu
+tor.execute(SetupLoggingActionExecu
+tor.java:31)
+	at org.gradle.launcher.daemon.serv
+er.exec.ExecuteBuild.doBuild(Execut
+eBuild.java:70)
+	at org.gradle.launcher.daemon.serv
+er.exec.BuildCommandOnly.execute(Bu
+ildCommandOnly.java:37)
+	at org.gradle.launcher.daemon.serv
+er.api.DaemonCommandExecution.proce
+ed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.serv
+er.exec.WatchForDisconnection.execu
+te(WatchForDisconnection.java:39)
+	at org.gradle.launcher.daemon.serv
+er.api.DaemonCommandExecution.proce
+ed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.serv
+er.exec.ResetDeprecationLogger.exec
+ute(ResetDeprecationLogger.java:29)
+	at org.gradle.launcher.daemon.serv
+er.api.DaemonCommandExecution.proce
+ed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.serv
+er.exec.RequestStopIfSingleUsedDaem
+on.execute(RequestStopIfSingleUsedD
+aemon.java:35)
+	at org.gradle.launcher.daemon.serv
+er.api.DaemonCommandExecution.proce
+ed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.serv
+er.exec.ForwardClientInput.lambda$e
+xecute$0(ForwardClientInput.java:40
+)
+	at org.gradle.internal.daemon.clie
+ntinput.ClientInputForwarder.forwar
+dInput(ClientInputForwarder.java:80
+)
+	at org.gradle.launcher.daemon.serv
+er.exec.ForwardClientInput.execute(
+ForwardClientInput.java:37)
+	at org.gradle.launcher.daemon.serv
+er.api.DaemonCommandExecution.proce
+ed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.serv
+er.exec.LogAndCheckHealth.execute(L
+ogAndCheckHealth.java:64)
+	at org.gradle.launcher.daemon.serv
+er.api.DaemonCommandExecution.proce
+ed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.serv
+er.exec.LogToClient.doBuild(LogToCl
+ient.java:63)
+	at org.gradle.launcher.daemon.serv
+er.exec.BuildCommandOnly.execute(Bu
+ildCommandOnly.java:37)
+	at org.gradle.launcher.daemon.serv
+er.api.DaemonCommandExecution.proce
+ed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.serv
+er.exec.EstablishBuildEnvironment.d
+oBuild(EstablishBuildEnvironment.ja
+va:84)
+	at org.gradle.launcher.daemon.serv
+er.exec.BuildCommandOnly.execute(Bu
+ildCommandOnly.java:37)
+	at org.gradle.launcher.daemon.serv
+er.api.DaemonCommandExecution.proce
+ed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.serv
+er.exec.StartBuildOrRespondWithBusy
+$1.run(StartBuildOrRespondWithBusy.
+java:52)
+	at org.gradle.launcher.daemon.serv
+er.DaemonStateCoordinator.lambda$ru
+nCommand$0(DaemonStateCoordinator.j
+ava:321)
+	at org.gradle.internal.concurrent.
+ExecutorPolicy$CatchAndRecordFailur
+es.onExecute(ExecutorPolicy.java:64
+)
+	at org.gradle.internal.concurrent.
+AbstractManagedExecutor$1.run(Abstr
+actManagedExecutor.java:48)
+
+
+BUILD FAILED in 695ms
